@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <form id="login-form">
+
+            <h1>Iniciar Sesión</h1>
+
+            <label for="usuario">Usuario</label>
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Ingrese usuario"
+                required
+            >
+
+            <label for="password">Contraseña</label>
+            <input
+                type="password"
+                id="password"
+                placeholder="Ingrese contraseña"
+                required
+            >
+
+            <button type="submit">
+                Ingresar
+            </button>
+
+        </form>
+
+    </main>
+
+    <script>
+
+        document.getElementById("login-form").addEventListener("submit", function (e) {
+
+            e.preventDefault();
+
+            window.location.href = "perfil.html";
+
+        });
+
+    </script>
+
+
+
+
+</body>
+
+</html>
